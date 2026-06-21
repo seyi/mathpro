@@ -147,6 +147,7 @@ function ExamRunner() {
             return (
               <button
                 key={i}
+                data-testid="quiz-option"
                 onClick={() => choose(i)}
                 disabled={answered}
                 className={clsx(
@@ -183,6 +184,7 @@ function ExamRunner() {
         {/* Feedback */}
         {answered && (
           <section
+            data-testid="quiz-feedback"
             className={clsx(
               "flex flex-col items-start gap-4 rounded-2xl p-6 md:flex-row md:items-center",
               isCorrect ? "bg-[#e7f3ff]" : "bg-error-container/40"
@@ -234,6 +236,7 @@ function ExamRunner() {
             </button>
           </div>
           <button
+            data-testid="quiz-next"
             onClick={advance}
             className="flex items-center gap-2 rounded-xl bg-gradient-to-b from-primary-container to-secondary px-10 py-3 font-bold text-white shadow-lg shadow-primary/20 transition-all duration-150 active:scale-95"
           >
@@ -264,7 +267,10 @@ function Results({
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-mesh-pattern p-6">
-      <div className="w-full max-w-md rounded-3xl bg-surface-container-lowest p-8 text-center shadow-[0_24px_48px_rgba(26,86,219,0.08)]">
+      <div
+        data-testid="quiz-results"
+        className="w-full max-w-md rounded-3xl bg-surface-container-lowest p-8 text-center shadow-[0_24px_48px_rgba(26,86,219,0.08)]"
+      >
         <div className="mx-auto mb-6 flex h-24 w-24 items-center justify-center rounded-full bg-primary/5">
           <span className="text-4xl font-extrabold text-primary">{grade}</span>
         </div>
