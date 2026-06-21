@@ -45,8 +45,12 @@ context mocking.
 - Keep e2e specs deterministic: the quiz timer starts at 30:00, so tests have
   ample time; never assert on wall-clock timing.
 
-## CI (planned)
+## CI
 
-Phase 4 adds a CI workflow running `npm run lint`, `npm test`, and
-`npm run test:e2e` on every pull request. Until then, run them locally before
-committing.
+`.github/workflows/ci.yml` runs on every push to `main` and every pull request:
+
+- **verify** job — `npm run lint`, `npm test`, `npm run build`
+- **e2e** job — `npm run test:e2e` (Playwright browsers are cached between runs;
+  the HTML report is uploaded as a build artifact)
+
+Run all of these locally before pushing to catch failures early.

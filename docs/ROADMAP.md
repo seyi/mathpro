@@ -13,6 +13,7 @@ The clickable shell, built from the design mocks.
 - [x] Exam-type selector (Common Entrance seeded; Command + ISL stubbed)
 - [x] Interactive quiz: timer, scoring, feedback, results
 - [x] Architecture docs + unit (Vitest) and e2e (Playwright) test scaffolding
+- [x] CI: GitHub Actions runs lint + unit + build and e2e on every push/PR
 
 ## Phase 1 — Real content & local progress
 
@@ -53,7 +54,6 @@ Introduce persistence and real identity behind the existing `lib/` boundary.
 - [ ] Accessibility audit (WCAG AA) and full keyboard navigation
 - [ ] Analytics and error monitoring
 - [ ] Localisation where useful; performance budgets
-- [ ] CI pipeline running unit + e2e on every PR
 
 ## Working agreements
 
