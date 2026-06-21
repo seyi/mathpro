@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CommonPrep NG - Student Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#004a87",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#004883",
+                        "on-primary-fixed-variant": "#003dab",
+                        "tertiary-fixed": "#d4e3ff",
+                        "on-surface": "#151c22",
+                        "surface-tint": "#1353d8",
+                        "on-secondary-fixed-variant": "#004395",
+                        "outline-variant": "#c3c5d7",
+                        "outline": "#737686",
+                        "secondary-container": "#2170e4",
+                        "on-background": "#151c22",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#0062b0",
+                        "primary-container": "#1a56db",
+                        "surface-container": "#e8eff7",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#00174d",
+                        "background": "#f6faff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#fefcff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#b5c4ff",
+                        "surface-bright": "#f6faff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b5c4ff",
+                        "surface-container-high": "#e2e9f1",
+                        "inverse-on-surface": "#eaf1f9",
+                        "secondary": "#0058be",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-surface-variant": "#434654",
+                        "inverse-surface": "#2a3137",
+                        "surface": "#f6faff",
+                        "on-tertiary-fixed": "#001c39",
+                        "on-tertiary-container": "#cadeff",
+                        "surface-dim": "#d4dbe3",
+                        "on-primary-container": "#d4dcff",
+                        "surface-container-low": "#edf4fc",
+                        "tertiary-fixed-dim": "#a4c9ff",
+                        "primary": "#003fb1",
+                        "surface-variant": "#dce3eb",
+                        "surface-container-highest": "#dce3eb",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "on-secondary-fixed": "#001a42"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .circular-progress {
+            background: conic-gradient(from 0deg, #1A56DB 72%, #dce3eb 0%);
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3 { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#f6faff]/80 dark:bg-slate-950/80 backdrop-blur-md docked full-width top-0 z-50 flex justify-between items-center w-full px-6 py-4 fixed shadow-sm shadow-blue-900/5">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-primary-container flex items-center justify-center border-2 border-white shadow-sm">
+<img alt="Student Profile Photo" class="w-full h-full object-cover" data-alt="close-up portrait of a young smiling Nigerian student in a light blue school uniform with soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsbxEKOzunlX-jwyH2RvbO8YcMDSLt-tJmnsmIsrhLuNQbE3INs9fW5rLFoXUf-CSmArS06pRrUNeKJG4McGWhTVblIXPDOblCSkuoyO991_MxVF6UsAAuJQow7LO3RUtm835aTBDbmzgDMDSH5EFQtl8gMJe7OGzu0rIJ6mHO8rba7J4oiolBqKRwe77-c8SrO2mA0CGn6LFaLhwG95JS-icSloWCbBTjgclB_BUEQfkRIfVLNd71pZk2WyqgGsr69RNxikHJY5Lz"/>
+</div>
+<span class="text-xl font-extrabold tracking-tight text-[#1A56DB] dark:text-blue-400">CommonPrep NG</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="relative flex items-center justify-center">
+<span class="material-symbols-outlined text-[#1A56DB] dark:text-blue-400 animate-pulse" data-icon="sync">sync</span>
+</div>
+</div>
+</header>
+<main class="px-6 pt-24 max-w-4xl mx-auto space-y-8">
+<!-- Welcome Header -->
+<section class="flex flex-col gap-1">
+<div class="flex items-center gap-3">
+<h1 class="text-3xl font-bold tracking-tight text-on-surface">Hello, Emeka!</h1>
+<div class="flex items-center bg-white px-3 py-1 rounded-full shadow-sm shadow-blue-900/5">
+<span class="text-sm">🔥</span>
+<span class="ml-1 text-xs font-bold text-on-surface-variant font-body">12 DAY STREAK</span>
+</div>
+</div>
+<p class="text-on-surface-variant body-lg">Ready to ace your Common Entrance Exam today?</p>
+</section>
+<!-- Bento Layout: Stats and CTA -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Progress Today Card -->
+<div class="md:col-span-1 bg-surface-container-lowest p-6 rounded-xl shadow-sm shadow-blue-900/5 flex flex-col items-center justify-center space-y-4">
+<h3 class="text-sm font-semibold text-on-surface-variant uppercase tracking-wider">Progress Today</h3>
+<div class="relative w-32 h-32 flex items-center justify-center">
+<div class="circular-progress w-full h-full rounded-full flex items-center justify-center">
+<div class="w-24 h-24 bg-white rounded-full flex flex-col items-center justify-center">
+<span class="text-2xl font-bold text-primary">72%</span>
+</div>
+</div>
+</div>
+<p class="text-xs text-on-surface-variant font-medium">3/5 Goals Met</p>
+</div>
+<!-- Primary CTA Card -->
+<div class="md:col-span-2 relative overflow-hidden bg-primary p-8 rounded-xl flex flex-col justify-between group shadow-xl shadow-blue-900/20">
+<div class="absolute -right-12 -top-12 w-48 h-48 bg-white/10 rounded-full blur-2xl"></div>
+<div class="absolute -left-6 -bottom-6 w-32 h-32 bg-secondary/20 rounded-full blur-xl"></div>
+<div class="relative z-10">
+<h2 class="text-2xl font-bold text-white mb-2">Timed Mock Exam</h2>
+<p class="text-primary-fixed-dim text-sm max-w-xs">Simulate the real exam experience with 60 questions across all subjects.</p>
+</div>
+<div class="relative z-10 mt-8">
+<button class="bg-white text-primary px-8 py-3.5 rounded-xl font-bold text-base flex items-center gap-2 hover:bg-surface-bright transition-all active:scale-95 duration-150 shadow-lg">
+                        Start Timed Mock Exam
+                        <span class="material-symbols-outlined text-xl" data-icon="rocket_launch">rocket_launch</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Quick Subject Grid -->
+<section class="space-y-4">
+<h3 class="text-lg font-bold text-on-surface">Practice by Subject</h3>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<!-- English -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">English</span>
+</button>
+<!-- Mathematics -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="calculate">calculate</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">Mathematics</span>
+</button>
+<!-- Basic Science -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="science">science</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">Basic Science</span>
+</button>
+<!-- Social Studies -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">Social Studies</span>
+</button>
+<!-- Verbal Reasoning -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="psychology">psychology</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">Verbal Reasoning</span>
+</button>
+<!-- Quantitative Reasoning -->
+<button class="flex flex-col items-start p-4 bg-surface-container-lowest rounded-xl hover:bg-blue-50 transition-colors text-left group shadow-sm shadow-blue-900/5">
+<div class="w-10 h-10 bg-blue-50 rounded-lg flex items-center justify-center mb-3 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+</div>
+<span class="text-sm font-semibold text-on-surface">Quantitative</span>
+</button>
+</div>
+</section>
+<!-- Secondary row of utilities -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<a class="flex items-center gap-3 p-4 bg-surface-container-low rounded-xl text-on-surface hover:bg-surface-container transition-colors shadow-sm shadow-blue-900/5" href="#">
+<div class="text-secondary">
+<span class="material-symbols-outlined" data-icon="history">history</span>
+</div>
+<span class="text-sm font-semibold">Past Questions</span>
+</a>
+<a class="flex items-center gap-3 p-4 bg-surface-container-low rounded-xl text-on-surface hover:bg-surface-container transition-colors shadow-sm shadow-blue-900/5" href="#">
+<div class="text-error">
+<span class="material-symbols-outlined" data-icon="assignment_late">assignment_late</span>
+</div>
+<span class="text-sm font-semibold">Weak Areas Review</span>
+</a>
+<a class="flex items-center gap-3 p-4 bg-surface-container-low rounded-xl text-on-surface hover:bg-surface-container transition-colors shadow-sm shadow-blue-900/5" href="#">
+<div class="text-tertiary">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</div>
+<span class="text-sm font-semibold">Download for Offline</span>
+</a>
+</section>
+<!-- Recent Activity Asymmetric Layout -->
+<section class="space-y-4">
+<div class="flex justify-between items-center">
+<h3 class="text-lg font-bold text-on-surface">Recent Performance</h3>
+<button class="text-xs font-bold text-primary uppercase tracking-widest">View All</button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm shadow-blue-900/5">
+<div class="p-4 flex items-center gap-4 border-l-4 border-primary bg-primary/5">
+<div class="w-12 h-12 rounded-lg bg-white flex items-center justify-center text-primary shadow-sm">
+<span class="font-bold">A+</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-on-surface">Mathematics Section A</p>
+<p class="text-xs text-on-surface-variant">Completed 2 hours ago • 28/30 Correct</p>
+</div>
+<div class="text-primary">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+<div class="p-4 flex items-center gap-4">
+<div class="w-12 h-12 rounded-lg bg-surface flex items-center justify-center text-on-surface-variant">
+<span class="font-bold">B</span>
+</div>
+<div class="flex-1">
+<p class="text-sm font-bold text-on-surface">English Comprehension</p>
+<p class="text-xs text-on-surface-variant">Completed Yesterday • 22/30 Correct</p>
+</div>
+<div class="text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-[#f6faff]/80 dark:bg-slate-950/80 backdrop-blur-md docked full-width bottom-0 rounded-t-2xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-3 shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<!-- Learn (Active) -->
+<a class="flex flex-col items-center justify-center text-[#1A56DB] dark:text-blue-300 relative after:content-[''] after:absolute after:-bottom-1 after:w-1 after:h-1 after:bg-[#1A56DB] after:rounded-full translate-y-[-2px] duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Learn</span>
+</a>
+<!-- Exams -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#1A56DB] dark:hover:text-blue-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Exams</span>
+</a>
+<!-- Progress -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#1A56DB] dark:hover:text-blue-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="analytics">analytics</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Progress</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center text-slate-400 dark:text-slate-500 hover:text-[#1A56DB] dark:hover:text-blue-400 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Inter'] text-[11px] font-semibold uppercase tracking-wider mt-1">Settings</span>
+</a>
+</nav>
+</body></html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Exam Interface | CommonPrep NG</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#004a87",
+                        "error": "#ba1a1a",
+                        "on-tertiary-fixed-variant": "#004883",
+                        "on-primary-fixed-variant": "#003dab",
+                        "tertiary-fixed": "#d4e3ff",
+                        "on-surface": "#151c22",
+                        "surface-tint": "#1353d8",
+                        "on-secondary-fixed-variant": "#004395",
+                        "outline-variant": "#c3c5d7",
+                        "outline": "#737686",
+                        "secondary-container": "#2170e4",
+                        "on-background": "#151c22",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#0062b0",
+                        "primary-container": "#1a56db",
+                        "surface-container": "#e8eff7",
+                        "secondary-fixed": "#d8e2ff",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed": "#00174d",
+                        "background": "#f6faff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-container": "#fefcff",
+                        "on-primary": "#ffffff",
+                        "inverse-primary": "#b5c4ff",
+                        "surface-bright": "#f6faff",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed-dim": "#b5c4ff",
+                        "surface-container-high": "#e2e9f1",
+                        "inverse-on-surface": "#eaf1f9",
+                        "secondary": "#0058be",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-surface-variant": "#434654",
+                        "inverse-surface": "#2a3137",
+                        "surface": "#f6faff",
+                        "on-tertiary-fixed": "#001c39",
+                        "on-tertiary-container": "#cadeff",
+                        "surface-dim": "#d4dbe3",
+                        "on-primary-container": "#d4dcff",
+                        "surface-container-low": "#edf4fc",
+                        "tertiary-fixed-dim": "#a4c9ff",
+                        "primary": "#003fb1",
+                        "surface-variant": "#dce3eb",
+                        "surface-container-highest": "#dce3eb",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed": "#dbe1ff",
+                        "on-secondary-fixed": "#001a42"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Plus Jakarta Sans"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- Top Progress Line -->
+<div class="fixed top-0 left-0 w-full h-1.5 bg-surface-container-highest z-[60]">
+<div class="h-full bg-secondary w-[20%] rounded-r-full"></div>
+</div>
+<!-- Top Navigation Anchor -->
+<header class="bg-[#f6faff]/80 backdrop-blur-md sticky top-0 z-50 flex justify-between items-center w-full px-6 py-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden">
+<img alt="Student Profile" class="w-full h-full object-cover" data-alt="cheerful young student profile photo in a school uniform with a bright smiling face and neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuALxZ31ZnrCimghbDWzaNmdYg2sfeMB8iQuqHzdV-EqhVDbjKBDzlO6UhBh9w6pXI7NyjEhel7IThdCw5v7bKp7t01UoeJ5rJziYbTWacAIhMUUTpW8W0OPiuGKaNnTNxFY4X6kvCInOsXvZIPJzIXBF1sKe9Djuq1QSitKZ0SzQnMXqEDdv73bzy9d4Fg7Hk5gtTo6SpYGxOJ0RThuE_LPN7GusPG5GSTXqL5mshqw5RWx8DtgxtcsNxAk4fjfMpghJZVMoEP4vEBp"/>
+</div>
+<div>
+<h1 class="text-[#1A56DB] text-lg font-bold font-headline leading-tight tracking-tight">Mathematics</h1>
+<p class="text-slate-500 text-xs font-semibold uppercase tracking-wider">Question 4/20</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low px-4 py-2 rounded-xl">
+<span class="material-symbols-outlined text-secondary text-xl">timer</span>
+<span class="font-mono font-bold text-on-surface">00:32:15</span>
+<button class="flex items-center justify-center w-8 h-8 rounded-lg hover:bg-blue-50 transition-colors">
+<span class="material-symbols-outlined text-secondary">pause_circle</span>
+</button>
+</div>
+<button class="flex items-center justify-center w-10 h-10 rounded-full hover:bg-blue-50 transition-colors">
+<span class="material-symbols-outlined text-[#1A56DB]" data-icon="sync">sync</span>
+</button>
+</header>
+<!-- Main Canvas -->
+<main class="flex-grow max-w-4xl mx-auto w-full px-6 pt-8 pb-32">
+<!-- Question Card -->
+<section class="mb-10">
+<div class="bg-surface-container-lowest rounded-2xl p-8 shadow-sm shadow-blue-900/5 relative overflow-hidden">
+<!-- Left accent bar -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-secondary"></div>
+<h2 class="text-2xl md:text-3xl font-headline font-bold text-on-surface mb-6 leading-tight">
+                    Calculate the area of a rectangle with length 10cm and width 5cm.
+                </h2>
+<div class="aspect-video w-full max-w-md mx-auto mb-2 rounded-xl overflow-hidden bg-surface-container-low">
+<img alt="Geometry Illustration" class="w-full h-full object-cover" data-alt="minimalist 3d geometric illustration of a rectangle with clean blue lines on a soft grid background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATzeWaXP8eIXcUVFuRFY3jFxCjOjvOsHc1WVXmuNtvHx6KlDgrR6H87oRLIrtFDsB2t4nmWHHcVtLYinlR4DDSjgyAQvO5U8mXMxZoI2A7Q8g7RX8Z6_zj2Xbqycr4N-rzS-zcLZxfBlvASzUXeD__1i5ozTvCQTGnnKOkCTigmYwDh8iqMQq0vMsAPh3RWISNpr8YlXyR9_gkKeRZ9BVWCHXzwvJ8T7Tsvk6p6h1Fz2TyjwviBV4YwtPoGX0SLHHLjlzPKPQiADJR"/>
+</div>
+</div>
+</section>
+<!-- Answer Options Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+<!-- Option A -->
+<button class="group flex items-center p-5 bg-surface-container-lowest rounded-xl text-left transition-all active:scale-[0.98] border-2 border-transparent hover:border-outline-variant">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center mr-4 group-hover:bg-primary-fixed transition-colors">
+<span class="font-bold text-on-surface-variant group-hover:text-primary">A</span>
+</div>
+<span class="text-lg font-semibold text-on-surface">15cm²</span>
+</button>
+<!-- Option B - Selected -->
+<button class="group flex items-center p-5 bg-surface-container-lowest rounded-xl text-left transition-all active:scale-[0.98] border-2 border-primary-container ring-4 ring-primary-container/5 relative">
+<div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center mr-4">
+<span class="font-bold text-on-primary">B</span>
+</div>
+<span class="text-lg font-bold text-on-surface">50cm²</span>
+<div class="ml-auto">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+</button>
+<!-- Option C -->
+<button class="group flex items-center p-5 bg-surface-container-lowest rounded-xl text-left transition-all active:scale-[0.98] border-2 border-transparent hover:border-outline-variant">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center mr-4">
+<span class="font-bold text-on-surface-variant">C</span>
+</div>
+<span class="text-lg font-semibold text-on-surface">25cm²</span>
+</button>
+<!-- Option D -->
+<button class="group flex items-center p-5 bg-surface-container-lowest rounded-xl text-left transition-all active:scale-[0.98] border-2 border-transparent hover:border-outline-variant">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low flex items-center justify-center mr-4">
+<span class="font-bold text-on-surface-variant">D</span>
+</div>
+<span class="text-lg font-semibold text-on-surface">100cm²</span>
+</button>
+</section>
+<!-- Feedback Banner -->
+<section class="bg-[#e7f3ff] rounded-2xl p-6 flex flex-col md:flex-row gap-4 items-start md:items-center">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-2xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-primary mb-1">Excellent Work!</h4>
+<p class="text-sm text-tertiary-container leading-relaxed">
+                    To find the area of a rectangle, multiply length by width (10cm × 5cm = 50cm²).
+                </p>
+</div>
+<a class="text-primary font-bold text-sm underline decoration-2 underline-offset-4 whitespace-nowrap" href="#">View Full Breakdown</a>
+</section>
+</main>
+<!-- Task-Focused Footer (Action Bar) -->
+<footer class="fixed bottom-0 left-0 w-full bg-[#f6faff]/90 backdrop-blur-xl z-50 px-6 py-6 border-t-0 shadow-[0_-8px_30px_rgb(0,0,0,0.04)]">
+<div class="max-w-4xl mx-auto flex items-center justify-between">
+<div class="flex gap-3">
+<button class="px-6 py-3 rounded-xl font-bold text-on-surface-variant bg-surface-container-high hover:bg-surface-dim transition-colors active:scale-95 duration-150">
+                    Skip
+                </button>
+<button class="px-6 py-3 rounded-xl font-bold text-on-surface-variant bg-surface-container-high flex items-center gap-2 hover:bg-surface-dim transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined text-lg">flag</span>
+<span class="hidden sm:inline">Flag for Review</span>
+</button>
+</div>
+<button class="px-10 py-3 rounded-xl font-bold text-white bg-gradient-to-b from-primary-container to-secondary flex items-center gap-2 shadow-lg shadow-primary/20 active:scale-95 transition-all duration-150">
+                Next
+                <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</footer>
+<!-- Bottom Navigation Shell (Suppressed as per task-focused journey rule, but maintained as anchor for visual structure in background) -->
+<!-- Note: Mobile navigation is hidden here to focus on the Exam UI -->
+</body></html>
